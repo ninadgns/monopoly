@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --board-bg: #C8E6C9;
+}
+
+body {
+  background-color: #1a1a2e;
+  color: white;
+}

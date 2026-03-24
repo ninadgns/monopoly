@@ -1,0 +1,10 @@
+export const STARTING_CASH = 1500;
+export const GO_SALARY = 200;
+export const JAIL_FINE = 50;
+export const JAIL_POSITION = 10;
+export const GO_TO_JAIL_POSITION = 30;
+export const INCOME_TAX_POSITION = 4;
+export const LUXURY_TAX_AMOUNT = 100;
+export const MAX_JAIL_TURNS = 3;
+export const HOUSES_IN_BANK = 32;
+export const HOTELS_IN_BANK = 12;
